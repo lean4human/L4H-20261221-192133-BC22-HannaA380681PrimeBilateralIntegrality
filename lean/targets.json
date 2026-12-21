@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "c1da94a7df0bb985ebf91f70c49999130bb881a6ee49318471fe201adaffb7f2",
-      "source": {
-        "revision": "07a3434b34e8503d6f618fbe4b540d91286072f5",
-        "path": "README.md",
-        "sha256": "42cc9570f8e00297fdffbd7cb6ab819bf44497744e9dcda819331e5bb771df76",
-        "authors": [
-          "Paul D. Hanna"
-        ],
-        "locator": "A380681, COMMENTS, the conjecture on the bilateral series. The AUTHOR field credits Paul D. Hanna and dates the entry 30 January 2025.",
-        "prior_credit": "Trureturing resolved the conjecture for natural parameters of at least two in issue #18831. The fixed Lean theorem proves the equivalence for every normalized rational solution and also proves existence for each such parameter."
-      },
       "reading": {
         "en": {
           "statement": "Let $p\\ge 2$ be an integer and let $F(x)\\in\\mathbb{Q}[[x]]$ satisfy $F(0)=1$ and\n\n$$px=\\sum_{n\\in\\mathbb{Z}}(-1)^n x^{pn}\\bigl(F(x)+x^n\\bigr)^{pn}.$$\n\nProve that $F(x)$ has integer coefficients if and only if $p$ is prime.",
@@ -35,7 +23,43 @@
           "title": "Hanna 的双边生成函数整系数猜想（OEIS A380681）",
           "value": "这个方程统一地生成有理系数。猜想刻画了哪些整数参数使所得级数的每个系数都是整数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Two is included. The zero series fails normalization and cannot refute the claim at the composite parameter four.",
+        "correspondence": {
+          "conclusion": "All coefficients admit integer representatives exactly when the parameter is prime, conditional on the given series solving the equation.",
+          "correspondence": "For each natural parameter at least two, take every normalized rational power series satisfying the coefficient equations. The solution predicate includes constant coefficient one and every required window equality. It governs the entire equivalence.",
+          "definitions": "Integer powers are computed in Laurent series. Symmetric sums use both endpoints and all windows beyond the stated coefficient bound.",
+          "hypotheses": "The solution predicate includes constant coefficient one and every required window equality. It governs the entire equivalence.",
+          "reviewer": "site-review-56NWbZootYdflay7GCcZxKNlTeNJAI95MDOBSVYoq5M",
+          "scope": "Paul D. Hanna poses the question. Trureturing fixes the range at two and above and proves the stated equivalence there.",
+          "source_statement": "Let $p\\ge 2$ be an integer and let $F(x)\\in\\mathbb{Q}[[x]]$ satisfy $F(0)=1$ and\n\n$$px=\\sum_{n\\in\\mathbb{Z}}(-1)^n x^{pn}\\bigl(F(x)+x^n\\bigr)^{pn}.$$\n\nProve that $F(x)$ has integer coefficients if and only if $p$ is prime."
+        },
+        "dependencies": "The target uses Laurent embeddings and finite sums, without assuming an analytic convergence theorem or a primality conclusion.",
+        "domains": "For each natural parameter at least two, take every normalized rational power series satisfying the coefficient equations.",
+        "evidence": {
+          "audit_sha256": "411b9793547e23382dcd166de17ee6b3241dc627cf7767dc694579f277e53d66",
+          "owner_pull_request": 1,
+          "proposal_sha256": "22d779b49595e7ecb0f03b9e6686c90e295da9577dc9a67e14e759a4e59a4674"
+        },
+        "nonvacuity": "The cited result includes existence for each admitted parameter. In particular the normalized series for parameter two is the OEIS example.",
+        "preparer": "site-publication-07a3434b34e8503d6f618fbe4b540d91286072f5",
+        "reviewer": "site-review-56NWbZootYdflay7GCcZxKNlTeNJAI95MDOBSVYoq5M",
+        "source_sha256": "42cc9570f8e00297fdffbd7cb6ab819bf44497744e9dcda819331e5bb771df76",
+        "target_digest": "c1da94a7df0bb985ebf91f70c49999130bb881a6ee49318471fe201adaffb7f2"
+      },
+      "source": {
+        "authors": [
+          "Paul D. Hanna"
+        ],
+        "locator": "A380681, COMMENTS, the conjecture on the bilateral series. The AUTHOR field credits Paul D. Hanna and dates the entry 30 January 2025.",
+        "path": "README.md",
+        "prior_credit": "Trureturing resolved the conjecture for natural parameters of at least two in issue #18831. The fixed Lean theorem proves the equivalence for every normalized rational solution and also proves existence for each such parameter.",
+        "revision": "07a3434b34e8503d6f618fbe4b540d91286072f5",
+        "sha256": "42cc9570f8e00297fdffbd7cb6ab819bf44497744e9dcda819331e5bb771df76"
+      },
+      "state": "ready",
+      "target_digest": "c1da94a7df0bb985ebf91f70c49999130bb881a6ee49318471fe201adaffb7f2"
     }
   }
 }
