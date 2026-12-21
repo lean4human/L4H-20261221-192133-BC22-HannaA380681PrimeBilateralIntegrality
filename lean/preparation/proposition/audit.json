@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Two is included. The zero series fails normalization and cannot refute the claim at the composite parameter four.",
+      "clause": "scope",
+      "conclusion": "All coefficients admit integer representatives exactly when the parameter is prime, conditional on the given series solving the equation.",
+      "definitions": "Integer powers are computed in Laurent series. Symmetric sums use both endpoints and all windows beyond the stated coefficient bound.",
+      "dependencies": "The target uses Laurent embeddings and finite sums, without assuming an analytic convergence theorem or a primality conclusion.",
+      "hypotheses": "The solution predicate includes constant coefficient one and every required window equality. It governs the entire equivalence.",
+      "nonvacuity": "The cited result includes existence for each admitted parameter. In particular the normalized series for parameter two is the OEIS example.",
+      "quantifiers": "For each natural parameter at least two, take every normalized rational power series satisfying the coefficient equations.",
+      "scope_and_credit": "Paul D. Hanna poses the question. Trureturing fixes the range at two and above and proves the stated equivalence there.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "22d779b49595e7ecb0f03b9e6686c90e295da9577dc9a67e14e759a4e59a4674",
+  "repository": "lean4human/L4H-20261221-192133-BC22-HannaA380681PrimeBilateralIntegrality",
+  "reviewer_operation": "site-review-56NWbZootYdflay7GCcZxKNlTeNJAI95MDOBSVYoq5M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Paul D. Hanna poses the question. Trureturing fixes the range at two and above and proves the stated equivalence there. For each natural parameter at least two, take every normalized rational power series satisfying the coefficient equations. All coefficients admit integer representatives exactly when the parameter is prime, conditional on the given series solving the equation. Two is included. The zero series fails normalization and cannot refute the claim at the composite parameter four.",
+  "source_digest": "42cc9570f8e00297fdffbd7cb6ab819bf44497744e9dcda819331e5bb771df76",
+  "target_id": "proposition"
+}
